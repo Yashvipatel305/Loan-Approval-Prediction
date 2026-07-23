@@ -35,8 +35,7 @@ Manual verification of loan applications can be time-consuming and prone to huma
 - Precision, Recall, and F1-Score
 
 ## Dataset Source
-The dataset used for building this model is sourced from Kaggle:
-[Loan Prediction Problem Dataset](https://kaggle.com)
+The dataset used for building this model is sourced from Kaggle
 
 ## Results & Final Outcome
 The predictive framework successfully highlights that credit history is the single most dominant factor influencing loan approvals. By evaluating and tuning different classification algorithms, the final optimized model provides a highly reliable tool for automating the screening process with minimized default risks.
